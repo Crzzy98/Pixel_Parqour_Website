@@ -1851,6 +1851,7 @@ body.home-page section {
 .team-member-content {
     width: 100%;
     max-width: 400px;
+    height: 100%;
 }
 
 .team-photo {
@@ -1867,7 +1868,7 @@ body.home-page section {
 /* Responsive adjustments for team carousel */
 @media (max-width: 768px) {
     .team-carousel-container {
-        height: 350px;
+        height: 600px;
     }
 
     .team-photo {
@@ -1878,7 +1879,7 @@ body.home-page section {
 
 @media (max-width: 480px) {
     .team-carousel-container {
-        height: 300px;
+        height: 400px;
     }
 
     .team-photo {
