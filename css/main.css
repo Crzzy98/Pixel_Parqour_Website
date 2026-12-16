@@ -1189,6 +1189,16 @@ body.home-page section {
     box-sizing: border-box;
 }
 
+@media (prefers-reduced-motion: no-preference) {
+    body.home-page section.scroll-reveal:not(.scroll-reveal-pending) {
+        transition: opacity 0.6s ease-out;
+    }
+
+    body.home-page section.scroll-reveal-pending:not(:focus-within) {
+        opacity: 0;
+    }
+}
+
 @media (max-width: 768px) {
     body.home-page main {
         width: calc(100vw - 2rem) !important;

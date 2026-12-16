@@ -1711,6 +1711,26 @@
 
             window.addEventListener('load', startAnimations);
         </script>
+        <script>
+            if ('IntersectionObserver' in window &&
+                window.matchMedia('(prefers-reduced-motion: no-preference)').matches) {
+                const sectionObserver = new IntersectionObserver(function (entries) {
+                    entries.forEach(function (entry) {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.remove('scroll-reveal-pending');
+                            sectionObserver.unobserve(entry.target);
+                        }
+                    });
+                });
+
+                document.querySelectorAll('body.home-page section').forEach(function (section) {
+                    if (section.getBoundingClientRect().top >= window.innerHeight) {
+                        section.classList.add('scroll-reveal', 'scroll-reveal-pending');
+                        sectionObserver.observe(section);
+                    }
+                });
+            }
+        </script>
 </body>
 
 </html>
