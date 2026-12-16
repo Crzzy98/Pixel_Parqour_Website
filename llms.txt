@@ -1,0 +1,32 @@
+# Pixel Parqour
+
+> Pixel Parqour develops web and mobile software with a focus on technology that supports user well-being as well as productivity. Its Healthy Vision Initiative explores healthier software design through research and collaboration.
+
+## Healthy software and products
+
+- [Healthy Tech Vision](https://pixelparqour.com/healthy-tech-vision.html): Pixel Parqour's approach to well-being, proposed healthy integrations, and the planned HealthTech Suite.
+- [NU Day](https://pixelparqour.com/healthy-tech-vision.html): Information about NU Day, a productivity app, and a link to Google Play.
+- [NU Day Feedback Survey](https://pixelparqour.com/nuday-survey.html): A survey for people who have used NU Day.
+- [Future Health Software Survey](https://pixelparqour.com/future-health-survey.html): Share priorities for future health-focused products and features.
+
+## Healthy Vision pilot study
+
+The Healthy Vision Initiative's pilot study is intended to explore how technology affects well-being and help inform healthy software development standards. Its stated goals include measuring digital wellness and changes in technology use, and evaluating mindfulness integration. These are research goals, not established findings.
+
+- [Pilot Study and Collaboration](https://pixelparqour.com/collaborate.html): Study goals, research protocol overview, and opportunities for academic and professional collaboration.
+- [Research Protocol: Healthy Vision Initiative v1](https://pixelparqour.com/docs/Research%20Protocol_%20Healthy%20Vision%20Initiative%20v1.pdf): The study protocol, including design, participant criteria, and outcome measurement.
+- [Healthy Vision Documents](https://pixelparqour.com/healthy-tech-vision.html#documents): Initiative and healthy development standards documents.
+
+## Software development services
+
+- [Services](https://pixelparqour.com/services.html): Project planning, web and mobile development, AI integrations, testing, and support.
+- [Web Solutions](https://pixelparqour.com/web-solutions.html): Website and web application development.
+- [Android Development](https://pixelparqour.com/android-development.html): Android app development.
+- [iOS Development](https://pixelparqour.com/ios-development.html): iOS app development.
+- [Startup Services](https://pixelparqour.com/startup-services.html): MVP planning, development, and launch support for startups.
+
+## Connect
+
+- [Start a Project](https://pixelparqour.com/quick-start.html): Project inquiry and getting started.
+- [Schedule a Call](https://pixelparqour.com/schedule-call.html): Contact Pixel Parqour about a project or collaboration.
+- Email: support@pixelparqour.com
